@@ -34,6 +34,7 @@
 * **先修建议**：Python / 线性代数 / 概率统计 / 控制基础 / Linux & Git。
 * **图标约定**：⭐ 必看 · 🧪 实作 · 🧱 SOP · 📦 代码/数据 · 📄 论文 · 🎥 视频（可选）。
 * **结构**：每个小节优先给出可操作的“起步三件事”。
+* **Ground-up 学习路线（12 周｜10h/周｜操作→LeRobot）**：见 [learning-path/README.md](learning-path/README.md)（每周可勾选清单 + 验收标准 + 教程模板）。
 
 ---
 
@@ -5629,3 +5630,4 @@ labels: ["AMA","question"]
 ---
 
 **🔗 加入Xbot社区,一起探索具身智能的未来!**
+# Xbotics-tutorial
